@@ -1,5 +1,7 @@
-#ifdef GRAFO_LISTA_H
+#ifndef GRAFO_LISTA_H
 #define GRAFO_LISTA_H   
+#include "node_lista.h"
+#include "node_adyacente.h"
 
 template <class T>
 class grafoLista{
@@ -12,7 +14,7 @@ class grafoLista{
         grafoLista(bool dirigido){
             head = NULL;
             numeroVertices = 0;
-            this-dirigido = dirigido;
+            this->dirigido = dirigido;
         }
         
         void insertarVertice();
