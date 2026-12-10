@@ -1,5 +1,5 @@
 
-#ifdef NODE_ADYACENTE_H
+#ifndef NODE_ADYACENTE_H
 #define NODE_ADYACENTE_H
 
 
