@@ -1,5 +1,5 @@
 
-#ifdef NODE_LISTA_H
+#ifndef NODE_LISTA_H
 #define NODE_LISTA_H
 
 #include "node_adyacente.h"
