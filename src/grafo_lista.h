@@ -17,7 +17,7 @@ class grafoLista{
         }
         
         bool insertarVertice(T data);
-        bool insertarArista(T VerticeOrigen , T VerticeDestino , double wheight);
+        bool insertarArista(T VerticeOrigen , T VerticeDestino , double weight);
         bool eliminarVertice(T data);
         void mostrarGrafo();
 

@@ -10,13 +10,13 @@ template <class T>
 class NodeAdyacente{
     private:
         NodeVertice<T>* vertice;
-        int wheight;
+        int weight;
         NodeAdyacente<T>* next;
         
     public:
-        NodeAdyacente(NodeVertice<T>* vertice, int wheight){
+        NodeAdyacente(NodeVertice<T>* vertice, int weight){
             this->vertice = vertice;
-            this->wheight = wheight;
+            this->weight = weight;
             this->next = NULL;
         }
 
@@ -24,8 +24,8 @@ class NodeAdyacente{
             return vertice;
         }
 
-        int getWheight(){
-            return wheight;
+        int getWeight(){
+            return weight;
         }
 
         NodeAdyacente<T>* getNext(){

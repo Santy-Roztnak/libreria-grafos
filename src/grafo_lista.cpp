@@ -23,9 +23,8 @@ using namespace std;
         
     }
 
-
     template<class T>
-    bool grafoLista<T>::insertarArista(T VerticeOrigen , T VerticeDestino , double wheight){
+    bool grafoLista<T>::insertarArista(T VerticeOrigen , T VerticeDestino , double weight){
         NodeVertice<T>* origen = head;
         NodeVertice<T>* destino = head;
 
@@ -58,11 +57,12 @@ using namespace std;
                 current = current->getNext();
             }
         }
-        NodeAdyacente<T>* nueva = new NodeAdyacente<T>(destino,wheight);
+
+        NodeAdyacente<T>* nueva = new NodeAdyacente<T>(destino,weight);
         NodeAdyacente<T>* inverso = NULL;
         if(!dirigido && origen != destino){
             try{
-                inverso = new NodeAdyacente<T>(origen , wheight);
+                inverso = new NodeAdyacente<T>(origen , weight);
             }
             catch(...){
                 delete nueva;
@@ -103,7 +103,6 @@ using namespace std;
 
         
         NodeVertice<T>* vertice = head;
-
         while (vertice != NULL) {
             NodeAdyacente<T>* adyacente = vertice->getAdyacentes();
             NodeAdyacente<T>* anteriorAdy = NULL;
@@ -152,7 +151,7 @@ using namespace std;
 
             while (adyacente != NULL) {
                 cout << " -> " << adyacente->getVertice()->getData()
-                    << " (Peso: " << adyacente->getWheight() << ")";
+                    << " (Peso: " << adyacente->getWeight() << ")";
 
                 adyacente = adyacente->getNext();
             }
