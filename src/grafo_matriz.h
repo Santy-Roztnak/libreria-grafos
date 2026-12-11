@@ -12,7 +12,7 @@ class grafoMatriz {
 		int capacidad;
 		bool dirigido;
 		
-		void remimensionar(int nuevaCapacidad);
+		void redimensionar(int nuevaCapacidad);
 		int buscarIndice(T dato);
 
 	public:
