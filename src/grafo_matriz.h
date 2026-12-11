@@ -11,9 +11,10 @@ class grafoMatriz {
 		int numeroVertices;
 		int capacidad;
 		bool dirigido;
-		
+
+		void validarIndice(int idx) const;
 		void redimensionar(int nuevaCapacidad);
-		int buscarIndice(T data);
+		int buscarIndice(const T& data) const;
 
 	public:
 		grafoMatriz(bool dirigido, int capacidadInicial = 10) {
@@ -42,7 +43,7 @@ class grafoMatriz {
 		void insertarVertice(T data);
 		void insertarArista(T origen, T destino, int weight = 1);
 		void eliminarVertice(T data);
-		void eliminarArtista(T data, T destino);
+		void eliminarArista(T origen, T destino);
 		void mostrarGrafo();
 };
 
