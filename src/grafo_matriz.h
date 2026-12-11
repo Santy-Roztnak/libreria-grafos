@@ -13,7 +13,7 @@ class grafoMatriz {
 		bool dirigido;
 		
 		void redimensionar(int nuevaCapacidad);
-		int buscarIndice(T dato);
+		int buscarIndice(T data);
 
 	public:
 		grafoMatriz(bool dirigido, int capacidadInicial = 10) {
@@ -39,10 +39,10 @@ class grafoMatriz {
 			delete[] vertices;
 		}
 		
-		void insertarVertice(T dato);
-		void insertarArista(T origen, T destino, int peso = 1);
-		void eliminarVertice(T dato);
-		void eliminarArtista(T dato, T destino);
+		void insertarVertice(T data);
+		void insertarArista(T origen, T destino, int weight = 1);
+		void eliminarVertice(T data);
+		void eliminarArtista(T data, T destino);
 		void mostrarGrafo();
 };
 
