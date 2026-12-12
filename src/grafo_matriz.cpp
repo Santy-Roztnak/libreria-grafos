@@ -1,5 +1,3 @@
-#ifndef GRAFO_MATRIZ_CPP
-#define GRAFO_MATRIZ_CPP
 #include "grafo_matriz.h"
 #include <climits>
 #include <stdexcept>
@@ -176,5 +174,3 @@ void grafoMatriz<T>::mostrarGrafo() {
         }
     }
 }
-
-#endif
