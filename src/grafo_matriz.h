@@ -5,19 +5,19 @@ using namespace std;
 
 template <class T>
 class grafoMatriz {
-	private:
-		T* vertices;
-		int** matriz;
-		int numeroVertices;
-		int capacidad;
-		bool dirigido;
-
+	
 		void validarIndice(int idx) const;
 		void redimensionar(int nuevaCapacidad);
 		int buscarIndice(const T& data) const;
 		int sumaSegura(int a, int b) const;
 
 	public:
+		T* vertices;
+		int** matriz;
+		int numeroVertices;
+		int capacidad;
+		bool dirigido;
+
 		grafoMatriz(bool dirigido, int capacidadInicial = 10) {
 			this->dirigido = dirigido;
 			this->numeroVertices = 0;

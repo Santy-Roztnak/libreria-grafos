@@ -1,6 +1,6 @@
 #ifndef RECORRIDOS_H
 #define RECORRIDOS_H
-
+#include <cstddef>
 #include "grafoLista.h"
 #include "grafoMatriz.h"
 
@@ -16,12 +16,12 @@ void caminoCorto_lista(grafoLista<T>& grafo, T inicio);
 
 //recorrido de matriz 
 template <class T>
-void recorridoBFS(grafoMatriz<T>&, T inicio);
+void matrizBFS(grafoMatriz<T>&, T inicio);
 
 template <class T>
-void recorridoDFS(grafoMatriz<T>&, T inicio);
+void matrizDFS(grafoMatriz<T>&, T inicio);
 
 template <class T>
-void caminoMasCorto(grafoMatriz<T>&, T origen, T destino);
+void caminoMasCorto_matriz(grafoMatriz<T>&, T origen, T destino);
 
 #endif
