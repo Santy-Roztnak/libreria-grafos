@@ -46,9 +46,7 @@ class grafoMatriz {
 		void eliminarVertice(T data);
 		void eliminarArista(T origen, T destino);
 		void mostrarGrafo();
-		void recorridoBFS(T inicio);
-		void recorridoDFS(T inicio);
-		void caminoMasCorto(T origen, T destino);
+	
 };
 
 #endif

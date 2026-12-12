@@ -15,10 +15,15 @@ class grafoLista{
             numeroVertices = 0;
             this -> dirigido = dirigido;
         }
+
+        NodeVertice<T>* getHead(){
+            return head;
+        }
         
         bool insertarVertice(T data);
         bool insertarArista(T VerticeOrigen , T VerticeDestino , double weight);
         bool eliminarVertice(T data);
+        bool eliminarArista(T VerticeOrigen ,  T VerticeDestino);
         void mostrarGrafo();
 
         ~grafoLista(){

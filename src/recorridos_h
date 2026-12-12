@@ -1,0 +1,27 @@
+#ifndef RECORRIDOS_H
+#define RECORRIDOS_H
+
+#include "grafoLista.h"
+#include "grafoMatriz.h"
+
+//recorrido de listas
+template <class T>
+void listaBFS(grafoLista<T>& grafo, T inicio);
+
+template <class T>
+void listaDFS(grafoLista<T>& grafo, T inicio);
+
+template <class T>
+void caminoCorto_lista(grafoLista<T>& grafo, T inicio);
+
+//recorrido de matriz 
+template <class T>
+void recorridoBFS(grafoMatriz<T>&, T inicio);
+
+template <class T>
+void recorridoDFS(grafoMatriz<T>&, T inicio);
+
+template <class T>
+void caminoMasCorto(grafoMatriz<T>&, T origen, T destino);
+
+#endif

@@ -10,7 +10,7 @@ template <class T>
 class NodeAdyacente{
     private:
         NodeVertice<T>* vertice;
-        int weight;
+        double weight;
         NodeAdyacente<T>* next;
         
     public:

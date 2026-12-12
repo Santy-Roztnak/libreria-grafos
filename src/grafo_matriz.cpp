@@ -177,6 +177,7 @@ void grafoMatriz<T>::mostrarGrafo() {
     }
 }
 
+// trasladar funciones 
 template <class T>
 void grafoMatriz<T>::recorridoBFS(T inicio) {
     int s = buscarIndice(inicio);

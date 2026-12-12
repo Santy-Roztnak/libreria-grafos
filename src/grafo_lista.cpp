@@ -137,6 +137,64 @@ using namespace std;
     }
 
     template<class T>
+    bool grafoLista<T>::eliminarArista(T VerticeOrigen ,  T VerticeDestino){
+        NodeVertice<T>* origen = head;
+        NodeVertice<T>* destino = head;
+
+        while(origen != NULL && origen->getData() != VerticeOrigen){
+            origen = origen->getNext();
+        }
+
+        while(destino != NULL && destino->getData() != VerticeDestino){
+            destino = destino->getNext();
+        }
+
+        if(origen == NULL || destino == NULL){
+            return false;
+        }
+
+        NodeAdyacente<T>* current = origen->getAdyacentes();
+        NodeAdyacente<T>* anterior = NULL; 
+
+        while(current != NULL && current->getVertice() != destino){
+            anterior = current;
+            current = current->getNext();
+        } 
+
+        if(current == NULL){
+            return false;
+        }
+
+        if(anterior == NULL){
+            origen->setAdyacentes(current->getNext());
+        }
+        else{
+            anterior->setNext(current->getNext());
+        }
+        delete current;
+
+        if(!dirigido && origen !=destino){
+            current =  destino->getAdyacentes();
+            anterior = NULL;
+
+            while(current != NULL && current->getVertice() != origen){
+                anterior = current;
+                current = current->getNext();
+            }
+            if(current != NULL){
+                if(anterior == NULL){
+                    destino->setAdyacentes(current->getNext());
+                }
+                else{
+                    anterior->setNext(current->getNext());
+                }
+                delete current;
+            }
+        }
+        return true; 
+    }
+
+    template<class T>
     void grafoLista<T>::mostrarGrafo(){
         NodeVertice<T>* current = head; 
 
