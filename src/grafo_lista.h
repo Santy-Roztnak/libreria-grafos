@@ -1,6 +1,7 @@
 #ifndef GRAFO_LISTA_H
 #define GRAFO_LISTA_H   
 #include "node_lista.h"
+#include <cstddef>
 
 template <class T>
 class grafoLista{

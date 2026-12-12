@@ -1,5 +1,6 @@
 #include "grafo_lista.h"
 #include <iostream>
+#include <cstddef>
 using namespace std;
 
     template <class T>

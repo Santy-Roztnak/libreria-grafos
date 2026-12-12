@@ -3,6 +3,7 @@
 #define NODE_LISTA_H
 
 #include "node_adyacente.h"
+#include <cstddef>
 
 template <class T>
 class NodeVertice {

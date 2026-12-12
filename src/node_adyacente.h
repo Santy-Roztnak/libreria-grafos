@@ -1,7 +1,7 @@
 
 #ifndef NODE_ADYACENTE_H
 #define NODE_ADYACENTE_H
-
+#include <cstddef>
 
 template <class T>
 class NodeVertice;
