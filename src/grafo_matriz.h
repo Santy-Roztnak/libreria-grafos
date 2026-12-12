@@ -5,19 +5,19 @@ using namespace std;
 
 template <class T>
 class grafoMatriz {
-	
-		void validarIndice(int idx) const;
-		void redimensionar(int nuevaCapacidad);
-		int buscarIndice(const T& data) const;
-		int sumaSegura(int a, int b) const;
-
-	public:
+	private:
 		T* vertices;
 		int** matriz;
 		int numeroVertices;
 		int capacidad;
 		bool dirigido;
 
+		void validarIndice(int idx) const;
+		void redimensionar(int nuevaCapacidad);
+		int buscarIndice(const T& data) const;
+		int sumaSegura(int a, int b) const;
+
+	public:
 		grafoMatriz(bool dirigido, int capacidadInicial = 10) {
 			this->dirigido = dirigido;
 			this->numeroVertices = 0;
@@ -46,6 +46,17 @@ class grafoMatriz {
 		void eliminarVertice(T data);
 		void eliminarArista(T origen, T destino);
 		void mostrarGrafo();
+		
+		int getNumeroVertices() const { return numeroVertices; }
+		T getVertice(int idx) const {
+    		validarIndice(idx);
+    		return vertices[idx];
+		}
+		int getPeso(int u, int v) const {
+		validarIndice(u);
+		validarIndice(v);
+		return matriz[u][v];
+	}		
 	
 };
 
