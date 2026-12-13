@@ -61,11 +61,11 @@ la librería se encuentra completa con sus implementaciones en la carpeta src
 |---|--|
 | main.cpp |  Contiene el programa principal y los casos de prueba. |
 | node_lista.h | Define los nodos que almacenan los vértices y sus adyacencias |
-| node_adyacente.cpp |  Define los nodos que representan las conexiones entre vértices. |
+| node_adyacente.h |  Define los nodos que representan las conexiones entre vértices. |
 | grafo_lista.h | Declara la clase grafoLista<T>.  |
 | grafo_lista.cpp | Contiene las operaciones de la implementación mediante listas de adyacencia. |
 |grafo_matriz.h |  Declara la clase grafoMatriz<T>. |
-| grafo_matriz.cpp | Contiene las operaciones de la implementación mediante listas de adyacencia. |
+| grafo_matriz.cpp | Contiene las operaciones de la implementación mediante matrices de adyacencia. |
 | recorridos.h |  Declara los algoritmos BFS, DFS y camino más corto.  |
 | recorridos.cpp | Implementa los algoritmos de recorrido y búsqueda para ambas representaciones. |
 
@@ -262,6 +262,10 @@ Inicializa el arreglo de vértices y la matriz de adyacencia con valores en cero
 **Destructor:**
 `~grafoMatriz()`
 Libera la memoria dinámica reservada para las filas de la matriz, el arreglo de punteros y el arreglo de vértices.
+
+**Consideración sobre los pesos:**
+
+El valor `0` representa la ausencia de una conexión en la matriz. Por tanto, no se distingue una arista con peso cero de una posición sin conexión.
 
 ## Tipos de datos
 
