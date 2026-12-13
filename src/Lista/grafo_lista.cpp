@@ -1,10 +1,15 @@
 #include "grafo_lista.h"
 #include <iostream>
 #include <cstddef>
+#include <climits >
 using namespace std;
 
     template <class T>
     bool grafoLista<T>::insertarVertice(T data){
+        if(numeroVertices == INT_MAX){
+            return false; 
+        }
+        
         NodeVertice<T>* current = head;
 
         while(current!=NULL){

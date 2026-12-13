@@ -5,6 +5,7 @@
 
 template <class T>
 class grafoLista{
+
     private:
         NodeVertice<T>* head;
         int numeroVertices;
@@ -16,6 +17,9 @@ class grafoLista{
             numeroVertices = 0;
             this -> dirigido = dirigido;
         }
+
+        grafoLista(const grafoLista<T>& otro) = delete;
+        grafoLista<T>& operator=(const grafoLista<T>& otro) = delete;
 
         NodeVertice<T>* getHead(){
             return head;

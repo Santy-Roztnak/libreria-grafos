@@ -14,7 +14,7 @@ class NodeAdyacente{
         NodeAdyacente<T>* next;
         
     public:
-        NodeAdyacente(NodeVertice<T>* vertice, int weight){
+        NodeAdyacente(NodeVertice<T>* vertice, double weight){
             this->vertice = vertice;
             this->weight = weight;
             this->next = NULL;
@@ -24,7 +24,7 @@ class NodeAdyacente{
             return vertice;
         }
 
-        int getWeight(){
+        double getWeight(){
             return weight;
         }
 
